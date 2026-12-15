@@ -1,40 +1,40 @@
 {
   "date": "2026-12-15",
   "account_id": "acc_001",
-  "nav": 92941.54,
+  "nav": 92872.88,
   "cash": 63183.88,
-  "invested_value": 29757.66,
+  "invested_value": 29689.0,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1038.74,
-      "value": 9348.66,
-      "pct_of_nav": 0.1006,
+      "price": 1034.0,
+      "value": 9306.0,
+      "pct_of_nav": 0.1002,
       "pe_ratio": null,
-      "return_1d": 0.0021031102878753412,
+      "return_1d": -0.002469707494018625,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PANW",
       "shares": 23,
-      "price": 437.7965,
-      "value": 10069.32,
-      "pct_of_nav": 0.1083,
+      "price": 437.0,
+      "value": 10051.0,
+      "pct_of_nav": 0.1082,
       "pe_ratio": null,
-      "return_1d": 0.017823681212656605,
+      "return_1d": 0.015971915467416838,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 430.82,
-      "value": 10339.68,
+      "price": 430.5,
+      "value": 10332.0,
       "pct_of_nav": 0.1112,
       "pe_ratio": null,
-      "return_1d": 0.0049686253469873225,
+      "return_1d": 0.004222165200961072,
       "return_1w": null,
       "return_1m": null
     }
@@ -81,7 +81,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17039896150738176,
+  "drawdown_pct": 0.17101182425210168,
   "top10": [
     {
       "ticker": "PANW",
@@ -495,10 +495,10 @@
     },
     {
       "date": "2026-12-15",
-      "nav": 92951.71
+      "nav": 92941.54
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-15T13:34:06.098934Z",
+  "generated_at": "2026-12-15T14:15:27.348596Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
