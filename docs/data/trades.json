@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-15",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 15,
+    "price": 659.91,
+    "value": 9898.65,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "PANW",
+    "side": "buy",
+    "shares": 23,
+    "price": 433.59,
+    "value": 9972.57,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 9,
+    "price": 1040.945556,
+    "value": 9368.51,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 429.816667,
+    "value": 10315.6,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-15",
+    "ticker": "DOCU",
+    "side": "sell",
+    "shares": 125,
+    "price": 82.3,
+    "value": 10287.5,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-12",
     "ticker": "V",
     "side": "sell",
