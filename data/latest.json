@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "account_id": "acc_001",
-  "nav": 92339.78,
+  "nav": 92187.0,
   "cash": 82594.5,
-  "invested_value": 9745.27,
+  "invested_value": 9592.5,
   "positions": [
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 649.685,
-      "value": 9745.27,
-      "pct_of_nav": 0.1055,
+      "price": 639.5,
+      "value": 9592.5,
+      "pct_of_nav": 0.1041,
       "pe_ratio": null,
-      "return_1d": -0.010606868194624279,
+      "return_1d": -0.0005938613490029309,
       "return_1w": null,
       "return_1m": null
     }
@@ -91,32 +91,27 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17577030268510827,
+  "drawdown_pct": 0.17713402494171065,
   "top10": [
     {
       "ticker": "PANW",
       "rank": 1,
-      "score": 81.19999999999999
+      "score": 76.0
     },
     {
       "ticker": "SHOP",
       "rank": 2,
-      "score": 63.599999999999994
+      "score": 66.25
     },
     {
       "ticker": "FTNT",
       "rank": 3,
-      "score": 55.599999999999994
+      "score": 57.25
     },
     {
       "ticker": "V",
       "rank": 4,
-      "score": 51.40000000000001
-    },
-    {
-      "ticker": "MA",
-      "rank": 5,
-      "score": 46.2
+      "score": 48.5
     }
   ],
   "watchlist": {
@@ -505,10 +500,10 @@
     },
     {
       "date": "2026-12-15",
-      "nav": 92363.7
+      "nav": 92339.78
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-15T15:02:25.850041Z",
+  "generated_at": "2026-12-16T04:55:32.159182Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
