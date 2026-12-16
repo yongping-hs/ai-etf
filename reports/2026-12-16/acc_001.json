@@ -1,18 +1,18 @@
 {
   "date": "2026-12-16",
   "account_id": "acc_001",
-  "nav": 92395.81,
+  "nav": 92377.41,
   "cash": 71820.93,
-  "invested_value": 20574.88,
+  "invested_value": 20556.48,
   "positions": [
     {
       "ticker": "PANW",
       "shares": 23,
-      "price": 458.0,
-      "value": 10534.0,
-      "pct_of_nav": 0.114,
+      "price": 457.2,
+      "value": 10515.6,
+      "pct_of_nav": 0.1138,
       "pe_ratio": null,
-      "return_1d": 0.041761441179146604,
+      "return_1d": 0.03994177053953235,
       "return_1w": null,
       "return_1m": null
     },
@@ -126,7 +126,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17527017597979716,
+  "drawdown_pct": 0.17543441534045612,
   "top10": [
     {
       "ticker": "PANW",
@@ -535,10 +535,10 @@
     },
     {
       "date": "2026-12-16",
-      "nav": 92373.04
+      "nav": 92395.81
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-16T23:11:17.304241Z",
+  "generated_at": "2026-12-16T23:18:32.626722Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
