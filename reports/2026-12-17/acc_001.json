@@ -1,29 +1,29 @@
 {
   "date": "2026-12-17",
   "account_id": "acc_001",
-  "nav": 92342.15,
+  "nav": 92417.63,
   "cash": 72086.31,
-  "invested_value": 20255.84,
+  "invested_value": 20331.32,
   "positions": [
     {
       "ticker": "PANW",
       "shares": 22,
-      "price": 460.52,
-      "value": 10131.44,
-      "pct_of_nav": 0.1097,
+      "price": 462.38,
+      "value": 10172.36,
+      "pct_of_nav": 0.1101,
       "pe_ratio": null,
-      "return_1d": 0.011531618599951677,
+      "return_1d": 0.015617106332506016,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 24,
-      "price": 421.85,
-      "value": 10124.4,
-      "pct_of_nav": 0.1096,
+      "price": 423.29,
+      "value": 10158.96,
+      "pct_of_nav": 0.1099,
       "pe_ratio": null,
-      "return_1d": 0.006898033225128994,
+      "return_1d": 0.010335115524155149,
       "return_1w": null,
       "return_1m": null
     }
@@ -118,8 +118,34 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.17574914794137125,
-  "top10": [],
+  "drawdown_pct": 0.17507540952058082,
+  "top10": [
+    {
+      "ticker": "PANW",
+      "rank": 1,
+      "score": 77.39999999999999
+    },
+    {
+      "ticker": "SHOP",
+      "rank": 2,
+      "score": 62.4
+    },
+    {
+      "ticker": "FTNT",
+      "rank": 3,
+      "score": 58.4
+    },
+    {
+      "ticker": "V",
+      "rank": 4,
+      "score": 53.80000000000001
+    },
+    {
+      "ticker": "MU",
+      "rank": 5,
+      "score": 46.0
+    }
+  ],
   "watchlist": {
     "AI & Chips": [
       "NVDA",
@@ -506,10 +532,10 @@
     },
     {
       "date": "2026-12-17",
-      "nav": 92335.28
+      "nav": 92342.15
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-17T19:29:23.254126Z",
+  "generated_at": "2026-12-17T19:51:58.881482Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
