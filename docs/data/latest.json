@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "account_id": "acc_001",
-  "nav": 92364.2,
+  "nav": 92375.7,
   "cash": 71820.93,
-  "invested_value": 20543.27,
+  "invested_value": 20554.77,
   "positions": [
     {
       "ticker": "PANW",
       "shares": 23,
-      "price": 456.01,
-      "value": 10488.23,
-      "pct_of_nav": 0.1136,
+      "price": 456.51,
+      "value": 10499.73,
+      "pct_of_nav": 0.1137,
       "pe_ratio": null,
-      "return_1d": 0.03723501046310619,
+      "return_1d": 0.03837230461286508,
       "return_1w": null,
       "return_1m": null
     },
@@ -21,7 +21,7 @@
       "shares": 24,
       "price": 418.96,
       "value": 10055.04,
-      "pct_of_nav": 0.1089,
+      "pct_of_nav": 0.1088,
       "pe_ratio": null,
       "return_1d": 0.0045556994197477035,
       "return_1w": null,
@@ -84,69 +84,34 @@
       "price": 654.411333,
       "value": 9816.17,
       "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "sell",
-      "shares": 15,
-      "price": 659.91,
-      "value": 9898.65,
-      "status": "filled"
-    },
-    {
-      "ticker": "PANW",
-      "side": "buy",
-      "shares": 23,
-      "price": 433.59,
-      "value": 9972.57,
-      "status": "filled"
-    },
-    {
-      "ticker": "COST",
-      "side": "buy",
-      "shares": 9,
-      "price": 1040.945556,
-      "value": 9368.51,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "buy",
-      "shares": 24,
-      "price": 429.816667,
-      "value": 10315.6,
-      "status": "filled"
-    },
-    {
-      "ticker": "DOCU",
-      "side": "sell",
-      "shares": 125,
-      "price": 82.3,
-      "value": 10287.5,
-      "status": "filled"
     }
   ],
-  "drawdown_pct": 0.1755523284901467,
+  "drawdown_pct": 0.1754496788897348,
   "top10": [
     {
       "ticker": "PANW",
       "rank": 1,
-      "score": 76.0
+      "score": 77.39999999999999
     },
     {
       "ticker": "SHOP",
       "rank": 2,
-      "score": 66.25
+      "score": 62.4
     },
     {
       "ticker": "FTNT",
       "rank": 3,
-      "score": 57.25
+      "score": 58.4
     },
     {
       "ticker": "V",
       "rank": 4,
-      "score": 48.5
+      "score": 53.80000000000001
+    },
+    {
+      "ticker": "MU",
+      "rank": 5,
+      "score": 46.0
     }
   ],
   "watchlist": {
@@ -173,8 +138,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.012704,
-    "qqq_1d": -0.008341
+    "spy_1d": 0.011008,
+    "qqq_1d": 0.019807
   },
   "nav_history": [
     {
@@ -535,10 +500,10 @@
     },
     {
       "date": "2026-12-16",
-      "nav": 92421.6
+      "nav": 92364.2
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-16T23:38:47.993624Z",
+  "generated_at": "2026-12-17T00:26:27.861535Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
