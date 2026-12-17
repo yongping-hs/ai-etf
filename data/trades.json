@@ -1,6 +1,24 @@
 [
   {
     "date": "2026-12-17",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 421.46,
+    "value": 10115.04,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-17",
+    "ticker": "PANW",
+    "side": "buy",
+    "shares": 22,
+    "price": 460.76,
+    "value": 10136.72,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-17",
     "ticker": "PANW",
     "side": "sell",
     "shares": 23,
