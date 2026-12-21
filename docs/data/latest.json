@@ -1,149 +1,65 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "account_id": "acc_001",
-  "nav": 93178.43,
-  "cash": 71588.83,
-  "invested_value": 21589.6,
+  "nav": 93392.68,
+  "cash": 71588.38,
+  "invested_value": 21804.3,
   "positions": [
     {
       "ticker": "FTNT",
       "shares": 58,
-      "price": 191.6,
-      "value": 11112.8,
-      "pct_of_nav": 0.1193,
+      "price": 194.43,
+      "value": 11276.94,
+      "pct_of_nav": 0.1207,
       "pe_ratio": null,
-      "return_1d": 0.0675284154223312,
+      "return_1d": 0.024286165841323433,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "MA",
       "shares": 16,
-      "price": 654.8,
-      "value": 10476.8,
-      "pct_of_nav": 0.1124,
+      "price": 657.96,
+      "value": 10527.36,
+      "pct_of_nav": 0.1127,
       "pe_ratio": null,
-      "return_1d": 0.013983306750081257,
+      "return_1d": 0.004825901038485159,
       "return_1w": null,
       "return_1m": null
     }
   ],
-  "trades": [
-    {
-      "ticker": "V",
-      "side": "sell",
-      "shares": 24,
-      "price": 428.95,
-      "value": 10294.8,
-      "status": "filled"
-    },
-    {
-      "ticker": "PANW",
-      "side": "sell",
-      "shares": 22,
-      "price": 486.24,
-      "value": 10697.28,
-      "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "buy",
-      "shares": 16,
-      "price": 656.93,
-      "value": 10510.88,
-      "status": "filled"
-    },
-    {
-      "ticker": "FTNT",
-      "side": "buy",
-      "shares": 58,
-      "price": 189.28,
-      "value": 10978.24,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "buy",
-      "shares": 24,
-      "price": 421.46,
-      "value": 10115.04,
-      "status": "filled"
-    },
-    {
-      "ticker": "PANW",
-      "side": "buy",
-      "shares": 22,
-      "price": 460.76,
-      "value": 10136.72,
-      "status": "filled"
-    },
-    {
-      "ticker": "PANW",
-      "side": "sell",
-      "shares": 23,
-      "price": 455.882609,
-      "value": 10485.3,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "sell",
-      "shares": 24,
-      "price": 418.002083,
-      "value": 10032.05,
-      "status": "filled"
-    },
-    {
-      "ticker": "PANW",
-      "side": "buy",
-      "shares": 23,
-      "price": 449.674348,
-      "value": 10342.51,
-      "status": "filled"
-    },
-    {
-      "ticker": "MA",
-      "side": "sell",
-      "shares": 15,
-      "price": 633.86,
-      "value": 9507.9,
-      "status": "filled"
-    },
-    {
-      "ticker": "V",
-      "side": "buy",
-      "shares": 24,
-      "price": 414.097501,
-      "value": 9938.34,
-      "status": "filled"
-    }
-  ],
-  "drawdown_pct": 0.16441486218755716,
+  "trades": [],
+  "drawdown_pct": 0.1624935579138501,
   "top10": [
     {
       "ticker": "PANW",
       "rank": 1,
-      "score": 83.6
+      "score": 84.0
     },
     {
       "ticker": "FTNT",
       "rank": 2,
-      "score": 57.39999999999999
-    },
-    {
-      "ticker": "SHOP",
-      "rank": 3,
-      "score": 57.0
+      "score": 69.66666666666667
     },
     {
       "ticker": "V",
-      "rank": 4,
-      "score": 53.00000000000001
+      "rank": 3,
+      "score": 56.83333333333334
     },
     {
       "ticker": "MA",
+      "rank": 4,
+      "score": 50.33333333333333
+    },
+    {
+      "ticker": "SHOP",
       "rank": 5,
-      "score": 47.00000000000001
+      "score": 47.666666666666664
+    },
+    {
+      "ticker": "COST",
+      "rank": 6,
+      "score": 39.49999999999999
     }
   ],
   "watchlist": {
@@ -170,8 +86,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": 0.033024,
-    "qqq_1d": 0.044527
+    "spy_1d": 0.01477,
+    "qqq_1d": 0.015748
   },
   "nav_history": [
     {
@@ -532,10 +448,10 @@
     },
     {
       "date": "2026-12-18",
-      "nav": 93143.63
+      "nav": 93178.43
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-18T23:49:23.097976Z",
+  "generated_at": "2026-12-21T20:01:38.489586Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
