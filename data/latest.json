@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "account_id": "acc_001",
-  "nav": 93518.78,
+  "nav": 93472.38,
   "cash": 71588.38,
-  "invested_value": 21930.4,
+  "invested_value": 21884.0,
   "positions": [
     {
       "ticker": "FTNT",
       "shares": 58,
-      "price": 196.32,
-      "value": 11386.56,
-      "pct_of_nav": 0.1218,
+      "price": 195.52,
+      "value": 11340.16,
+      "pct_of_nav": 0.1213,
       "pe_ratio": null,
-      "return_1d": 0.03424296702138869,
+      "return_1d": 0.030028448003371705,
       "return_1w": null,
       "return_1m": null
     },
@@ -21,7 +21,7 @@
       "shares": 16,
       "price": 658.99,
       "value": 10543.84,
-      "pct_of_nav": 0.1127,
+      "pct_of_nav": 0.1128,
       "pe_ratio": null,
       "return_1d": 0.0063989004276115685,
       "return_1w": null,
@@ -29,37 +29,27 @@
     }
   ],
   "trades": [],
-  "drawdown_pct": 0.1606324670197047,
+  "drawdown_pct": 0.16104892512074367,
   "top10": [
     {
-      "ticker": "PANW",
+      "ticker": "SHOP",
       "rank": 1,
-      "score": 84.0
+      "score": 71.25
     },
     {
-      "ticker": "FTNT",
+      "ticker": "META",
       "rank": 2,
-      "score": 69.66666666666667
+      "score": 70.25
     },
     {
       "ticker": "V",
       "rank": 3,
-      "score": 56.83333333333334
+      "score": 58.0
     },
     {
       "ticker": "MA",
       "rank": 4,
-      "score": 50.33333333333333
-    },
-    {
-      "ticker": "SHOP",
-      "rank": 5,
-      "score": 47.666666666666664
-    },
-    {
-      "ticker": "COST",
-      "rank": 6,
-      "score": 39.49999999999999
+      "score": 48.5
     }
   ],
   "watchlist": {
@@ -86,8 +76,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": 0.01477,
-    "qqq_1d": 0.015748
+    "spy_1d": 0.005623,
+    "qqq_1d": 0.000133
   },
   "nav_history": [
     {
@@ -452,6 +442,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-21T23:54:57.401684Z",
+  "generated_at": "2026-12-22T00:55:22.762066Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
