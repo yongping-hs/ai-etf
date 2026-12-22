@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-22",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 437.33,
+    "value": 10495.92,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "PANW",
+    "side": "buy",
+    "shares": 21,
+    "price": 488.431429,
+    "value": 10257.06,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 10,
+    "price": 1047.052,
+    "value": 10470.52,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "FTNT",
+    "side": "sell",
+    "shares": 58,
+    "price": 195.31,
+    "value": 11327.98,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-22",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 16,
+    "price": 664.87,
+    "value": 10637.92,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-18",
     "ticker": "V",
     "side": "sell",
