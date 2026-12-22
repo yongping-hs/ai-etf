@@ -1,29 +1,29 @@
 {
   "date": "2026-12-22",
   "account_id": "acc_001",
-  "nav": 93657.29,
+  "nav": 93648.52,
   "cash": 73366.32,
-  "invested_value": 20290.97,
+  "invested_value": 20282.2,
   "positions": [
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 670.28,
-      "value": 10054.2,
-      "pct_of_nav": 0.1074,
+      "price": 669.88,
+      "value": 10048.2,
+      "pct_of_nav": 0.1073,
       "pe_ratio": null,
-      "return_1d": 0.01713227818328042,
+      "return_1d": 0.016525288699373263,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "META",
       "shares": 14,
-      "price": 731.198,
-      "value": 10236.77,
+      "price": 730.9999,
+      "value": 10234.0,
       "pct_of_nav": 0.1093,
       "pe_ratio": null,
-      "return_1d": 0.012052761975944262,
+      "return_1d": 0.011778571329707008,
       "return_1w": null,
       "return_1m": null
     }
@@ -110,7 +110,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.15548901585474145,
+  "drawdown_pct": 0.15556809524440718,
   "top10": [
     {
       "ticker": "SHOP",
@@ -519,10 +519,10 @@
     },
     {
       "date": "2026-12-22",
-      "nav": 93661.76
+      "nav": 93657.29
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-22T23:25:14.624191Z",
+  "generated_at": "2026-12-22T23:37:33.024417Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
