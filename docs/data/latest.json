@@ -1,45 +1,69 @@
 {
   "date": "2026-12-22",
   "account_id": "acc_001",
-  "nav": 93602.17,
-  "cash": 62330.78,
-  "invested_value": 31271.39,
+  "nav": 93627.12,
+  "cash": 72738.74,
+  "invested_value": 20889.0,
   "positions": [
     {
-      "ticker": "COST",
-      "shares": 10,
-      "price": 1044.59,
-      "value": 10445.9,
-      "pct_of_nav": 0.1116,
+      "ticker": "MA",
+      "shares": 13,
+      "price": 668.42,
+      "value": 8689.46,
+      "pct_of_nav": 0.0928,
       "pe_ratio": null,
-      "return_1d": 0.01361395746002171,
+      "return_1d": 0.01430977708311196,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "META",
+      "shares": 14,
+      "price": 731.0,
+      "value": 10234.0,
+      "pct_of_nav": 0.1093,
+      "pe_ratio": null,
+      "return_1d": 0.011778709739927184,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PANW",
-      "shares": 21,
-      "price": 491.89,
-      "value": 10329.69,
-      "pct_of_nav": 0.1104,
+      "shares": 4,
+      "price": 491.385,
+      "value": 1965.54,
+      "pct_of_nav": 0.021,
       "pe_ratio": null,
-      "return_1d": -0.002777439889713345,
-      "return_1w": null,
-      "return_1m": null
-    },
-    {
-      "ticker": "V",
-      "shares": 24,
-      "price": 437.325,
-      "value": 10495.8,
-      "pct_of_nav": 0.1121,
-      "pe_ratio": null,
-      "return_1d": 0.010688698867575688,
+      "return_1d": -0.003801240724972631,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "V",
+      "side": "sell",
+      "shares": 24,
+      "price": 437.85,
+      "value": 10508.4,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "sell",
+      "shares": 10,
+      "price": 1047.63,
+      "value": 10476.3,
+      "status": "filled"
+    },
+    {
+      "ticker": "META",
+      "side": "buy",
+      "shares": 14,
+      "price": 731.21,
+      "value": 10236.94,
+      "status": "filled"
+    },
     {
       "ticker": "V",
       "side": "buy",
@@ -81,7 +105,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.15598603477815984,
+  "drawdown_pct": 0.15576105977563284,
   "top10": [
     {
       "ticker": "SHOP",
@@ -490,10 +514,10 @@
     },
     {
       "date": "2026-12-22",
-      "nav": 93606.7
+      "nav": 93602.17
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-22T20:07:30.165571Z",
+  "generated_at": "2026-12-22T20:30:26.967655Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
