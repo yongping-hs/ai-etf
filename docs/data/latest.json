@@ -1,34 +1,66 @@
 {
   "date": "2026-12-23",
   "account_id": "acc_001",
-  "nav": 93703.25,
-  "cash": 73365.21,
-  "invested_value": 20338.04,
+  "nav": 93681.97,
+  "cash": 72647.37,
+  "invested_value": 21034.6,
   "positions": [
     {
-      "ticker": "MA",
-      "shares": 15,
-      "price": 673.705,
-      "value": 10105.58,
-      "pct_of_nav": 0.1078,
+      "ticker": "COST",
+      "shares": 10,
+      "price": 1046.26,
+      "value": 10462.6,
+      "pct_of_nav": 0.1117,
       "pe_ratio": null,
-      "return_1d": 0.005709977906490782,
+      "return_1d": -0.0013744392478763526,
       "return_1w": null,
       "return_1m": null
     },
     {
-      "ticker": "META",
-      "shares": 14,
-      "price": 730.8901,
-      "value": 10232.46,
-      "pct_of_nav": 0.1092,
+      "ticker": "V",
+      "shares": 24,
+      "price": 440.5,
+      "value": 10572.0,
+      "pct_of_nav": 0.1128,
       "pe_ratio": null,
-      "return_1d": -0.0015708158024151718,
+      "return_1d": 0.004057257476294613,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "META",
+      "side": "sell",
+      "shares": 14,
+      "price": 730.185,
+      "value": 10222.59,
+      "status": "filled"
+    },
+    {
+      "ticker": "MA",
+      "side": "sell",
+      "shares": 15,
+      "price": 673.09,
+      "value": 10096.35,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "buy",
+      "shares": 10,
+      "price": 1046.25,
+      "value": 10462.5,
+      "status": "filled"
+    },
+    {
+      "ticker": "V",
+      "side": "buy",
+      "shares": 24,
+      "price": 440.595,
+      "value": 10574.28,
+      "status": "filled"
+    },
     {
       "ticker": "V",
       "side": "sell",
@@ -110,7 +142,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.14680795231176974,
+  "drawdown_pct": 0.14700171215227478,
   "top10": [
     {
       "ticker": "SHOP",
@@ -519,10 +551,10 @@
     },
     {
       "date": "2026-12-23",
-      "nav": 93707.35
+      "nav": 93703.25
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-23T19:45:48.845295Z",
+  "generated_at": "2026-12-23T20:06:54.060126Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
