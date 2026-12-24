@@ -1,5 +1,131 @@
 [
   {
+    "date": "2026-12-24",
+    "ticker": "META",
+    "side": "sell",
+    "shares": 14,
+    "price": 730.185,
+    "value": 10222.59,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 15,
+    "price": 673.09,
+    "value": 10096.35,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 10,
+    "price": 1046.25,
+    "value": 10462.5,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 440.595,
+    "value": 10574.28,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 24,
+    "price": 437.85,
+    "value": 10508.4,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "PANW",
+    "side": "sell",
+    "shares": 21,
+    "price": 491.128095,
+    "value": 10313.69,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "COST",
+    "side": "sell",
+    "shares": 10,
+    "price": 1047.63,
+    "value": 10476.3,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "MA",
+    "side": "buy",
+    "shares": 15,
+    "price": 668.394,
+    "value": 10025.91,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 731.21,
+    "value": 10236.94,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 24,
+    "price": 437.33,
+    "value": 10495.92,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "PANW",
+    "side": "buy",
+    "shares": 21,
+    "price": 488.431429,
+    "value": 10257.06,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 10,
+    "price": 1047.052,
+    "value": 10470.52,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "FTNT",
+    "side": "sell",
+    "shares": 58,
+    "price": 195.31,
+    "value": 11327.98,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-24",
+    "ticker": "MA",
+    "side": "sell",
+    "shares": 16,
+    "price": 664.87,
+    "value": 10637.92,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-23",
     "ticker": "META",
     "side": "sell",
