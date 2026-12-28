@@ -1,35 +1,103 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-28",
   "account_id": "acc_001",
-  "nav": 93902.88,
-  "cash": 72646.94,
-  "invested_value": 21255.94,
+  "nav": 94022.13,
+  "cash": 42671.57,
+  "invested_value": 51350.56,
   "positions": [
     {
-      "ticker": "COST",
-      "shares": 10,
-      "price": 1051.81,
-      "value": 10518.1,
-      "pct_of_nav": 0.112,
+      "ticker": "META",
+      "shares": 28,
+      "price": 727.57,
+      "value": 20371.96,
+      "pct_of_nav": 0.2167,
       "pe_ratio": null,
-      "return_1d": 0.0,
+      "return_1d": -0.012647749324865227,
       "return_1w": null,
       "return_1m": null
     },
     {
-      "ticker": "V",
-      "shares": 24,
-      "price": 447.41,
-      "value": 10737.84,
-      "pct_of_nav": 0.1144,
+      "ticker": "PLTR",
+      "shares": 100,
+      "price": 206.536,
+      "value": 20653.6,
+      "pct_of_nav": 0.2197,
       "pe_ratio": null,
-      "return_1d": 0.0,
+      "return_1d": -0.007801691006917732,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "SHOP",
+      "shares": 59,
+      "price": 175.0,
+      "value": 10325.0,
+      "pct_of_nav": 0.1098,
+      "pe_ratio": null,
+      "return_1d": -0.02772376243124623,
       "return_1w": null,
       "return_1m": null
     }
   ],
-  "trades": [],
-  "drawdown_pct": 0.14220859257738128,
+  "trades": [
+    {
+      "ticker": "SHOP",
+      "side": "buy",
+      "shares": 59,
+      "price": 176.496271,
+      "value": 10413.28,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "sell",
+      "shares": 10,
+      "price": 1057.09,
+      "value": 10570.9,
+      "status": "filled"
+    },
+    {
+      "ticker": "V",
+      "side": "sell",
+      "shares": 24,
+      "price": 446.65,
+      "value": 10719.6,
+      "status": "filled"
+    },
+    {
+      "ticker": "META",
+      "side": "buy",
+      "shares": 14,
+      "price": 727.81,
+      "value": 10189.34,
+      "status": "filled"
+    },
+    {
+      "ticker": "PLTR",
+      "side": "buy",
+      "shares": 50,
+      "price": 205.078,
+      "value": 10253.9,
+      "status": "filled"
+    },
+    {
+      "ticker": "PLTR",
+      "side": "buy",
+      "shares": 50,
+      "price": 204.7488,
+      "value": 10237.44,
+      "status": "filled"
+    },
+    {
+      "ticker": "META",
+      "side": "buy",
+      "shares": 14,
+      "price": 726.565,
+      "value": 10171.91,
+      "status": "filled"
+    }
+  ],
+  "drawdown_pct": 0.12420914440189783,
   "top10": [
     {
       "ticker": "META",
@@ -80,10 +148,6 @@
     "qqq_1d": 0.005286
   },
   "nav_history": [
-    {
-      "date": "2026-08-31",
-      "nav": 109470.53
-    },
     {
       "date": "2026-09-01",
       "nav": 107356.83
@@ -439,9 +503,13 @@
     {
       "date": "2026-12-25",
       "nav": 93902.88
+    },
+    {
+      "date": "2026-12-26",
+      "nav": 93902.88
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-26T00:24:51.882786Z",
+  "generated_at": "2026-12-28T21:19:35.631668Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }

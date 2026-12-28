@@ -1,5 +1,68 @@
 [
   {
+    "date": "2026-12-28",
+    "ticker": "SHOP",
+    "side": "buy",
+    "shares": 59,
+    "price": 176.496271,
+    "value": 10413.28,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "COST",
+    "side": "sell",
+    "shares": 10,
+    "price": 1057.09,
+    "value": 10570.9,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 24,
+    "price": 446.65,
+    "value": 10719.6,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 727.81,
+    "value": 10189.34,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "PLTR",
+    "side": "buy",
+    "shares": 50,
+    "price": 205.078,
+    "value": 10253.9,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "PLTR",
+    "side": "buy",
+    "shares": 50,
+    "price": 204.7488,
+    "value": 10237.44,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-28",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 726.565,
+    "value": 10171.91,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-25",
     "ticker": "META",
     "side": "sell",
