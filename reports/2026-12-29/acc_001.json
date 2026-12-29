@@ -1,40 +1,40 @@
 {
   "date": "2026-12-29",
   "account_id": "acc_001",
-  "nav": 94040.19,
+  "nav": 93996.57,
   "cash": 42671.57,
-  "invested_value": 51368.62,
+  "invested_value": 51325.0,
   "positions": [
     {
       "ticker": "META",
       "shares": 28,
-      "price": 727.99,
-      "value": 20383.72,
-      "pct_of_nav": 0.2168,
+      "price": 726.6,
+      "value": 20344.8,
+      "pct_of_nav": 0.2164,
       "pe_ratio": null,
-      "return_1d": -0.012077786372457188,
+      "return_1d": -0.013964092333998241,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PLTR",
       "shares": 100,
-      "price": 206.6472,
-      "value": 20664.72,
-      "pct_of_nav": 0.2197,
+      "price": 206.67,
+      "value": 20667.0,
+      "pct_of_nav": 0.2199,
       "pe_ratio": null,
-      "return_1d": -0.007267486548808602,
+      "return_1d": -0.007157955418908576,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "SHOP",
       "shares": 59,
-      "price": 174.9183,
-      "value": 10320.18,
+      "price": 174.8,
+      "value": 10313.2,
       "pct_of_nav": 0.1097,
       "pe_ratio": null,
-      "return_1d": -0.028177676537585537,
+      "return_1d": -0.028834935274181885,
       "return_1w": null,
       "return_1m": null
     }
@@ -97,7 +97,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12123543731484325,
+  "drawdown_pct": 0.12164304719126229,
   "top10": [
     {
       "ticker": "META",
@@ -110,19 +110,19 @@
       "score": 67.79999999999998
     },
     {
-      "ticker": "V",
+      "ticker": "SHOP",
       "rank": 3,
-      "score": 61.60000000000001
+      "score": 61.0
     },
     {
-      "ticker": "SHOP",
+      "ticker": "V",
       "rank": 4,
-      "score": 61.0
+      "score": 60.80000000000001
     },
     {
       "ticker": "COST",
       "rank": 5,
-      "score": 36.4
+      "score": 37.199999999999996
     }
   ],
   "watchlist": {
@@ -153,10 +153,6 @@
     "qqq_1d": -0.003187
   },
   "nav_history": [
-    {
-      "date": "2026-09-02",
-      "nav": 106677.44
-    },
     {
       "date": "2026-09-03",
       "nav": 106980.81
@@ -512,9 +508,13 @@
     {
       "date": "2026-12-28",
       "nav": 94001.74
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 94040.19
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-29T00:01:21.326674Z",
+  "generated_at": "2026-12-29T00:15:33.460384Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
