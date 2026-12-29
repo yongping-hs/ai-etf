@@ -1,40 +1,40 @@
 {
   "date": "2026-12-29",
   "account_id": "acc_001",
-  "nav": 94001.74,
+  "nav": 93936.81,
   "cash": 42671.57,
-  "invested_value": 51330.17,
+  "invested_value": 51265.24,
   "positions": [
     {
       "ticker": "META",
       "shares": 28,
-      "price": 727.2455,
-      "value": 20362.87,
-      "pct_of_nav": 0.2166,
+      "price": 727.3,
+      "value": 20364.4,
+      "pct_of_nav": 0.2168,
       "pe_ratio": null,
-      "return_1d": -0.013088113558332986,
+      "return_1d": -0.013014154079984845,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PLTR",
       "shares": 100,
-      "price": 206.6,
-      "value": 20660.0,
-      "pct_of_nav": 0.2198,
+      "price": 205.9,
+      "value": 20590.0,
+      "pct_of_nav": 0.2192,
       "pe_ratio": null,
-      "return_1d": -0.00749423520368948,
+      "return_1d": -0.010857033051498804,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "SHOP",
       "shares": 59,
-      "price": 174.7,
-      "value": 10307.3,
-      "pct_of_nav": 0.1097,
+      "price": 174.76,
+      "value": 10310.84,
+      "pct_of_nav": 0.1098,
       "pe_ratio": null,
-      "return_1d": -0.02939052169564987,
+      "return_1d": -0.029057169842769143,
       "return_1w": null,
       "return_1m": null
     }
@@ -97,7 +97,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12159473579600585,
+  "drawdown_pct": 0.12220147832869484,
   "top10": [
     {
       "ticker": "META",
@@ -148,10 +148,7 @@
       "UBER"
     ]
   },
-  "benchmark": {
-    "spy_1d": -0.002229,
-    "qqq_1d": -0.003187
-  },
+  "benchmark": {},
   "nav_history": [
     {
       "date": "2026-09-03",
@@ -511,10 +508,10 @@
     },
     {
       "date": "2026-12-29",
-      "nav": 94001.07
+      "nav": 94001.74
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-29T00:50:39.048556Z",
+  "generated_at": "2026-12-29T01:12:31.044456Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
