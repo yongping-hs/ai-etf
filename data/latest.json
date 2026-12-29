@@ -1,9 +1,9 @@
 {
   "date": "2026-12-29",
   "account_id": "acc_001",
-  "nav": 94108.82,
+  "nav": 94110.89,
   "cash": 73270.42,
-  "invested_value": 20838.4,
+  "invested_value": 20840.47,
   "positions": [
     {
       "ticker": "COST",
@@ -19,11 +19,11 @@
     {
       "ticker": "V",
       "shares": 23,
-      "price": 446.8,
-      "value": 10276.4,
+      "price": 446.89,
+      "value": 10278.47,
       "pct_of_nav": 0.1092,
       "pe_ratio": null,
-      "return_1d": -0.0006262861232888358,
+      "return_1d": -0.0004249798693746035,
       "return_1w": null,
       "return_1m": null
     }
@@ -126,7 +126,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12059411989580054,
+  "drawdown_pct": 0.12057477664857028,
   "top10": [
     {
       "ticker": "META",
@@ -544,6 +544,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-29T21:40:32.481737Z",
+  "generated_at": "2026-12-29T21:53:19.427323Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
