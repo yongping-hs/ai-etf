@@ -1,29 +1,29 @@
 {
   "date": "2026-12-29",
   "account_id": "acc_001",
-  "nav": 94042.63,
+  "nav": 94034.25,
   "cash": 42671.57,
-  "invested_value": 51371.06,
+  "invested_value": 51362.68,
   "positions": [
     {
       "ticker": "META",
       "shares": 28,
-      "price": 728.0,
-      "value": 20384.0,
-      "pct_of_nav": 0.2168,
+      "price": 727.92,
+      "value": 20381.76,
+      "pct_of_nav": 0.2167,
       "pe_ratio": null,
-      "return_1d": -0.012064215825971293,
+      "return_1d": -0.012172780197858606,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PLTR",
       "shares": 100,
-      "price": 206.6914,
-      "value": 20669.14,
-      "pct_of_nav": 0.2198,
+      "price": 206.63,
+      "value": 20663.0,
+      "pct_of_nav": 0.2197,
       "pe_ratio": null,
-      "return_1d": -0.007055149884704118,
+      "return_1d": -0.007350115295926216,
       "return_1w": null,
       "return_1m": null
     },
@@ -97,7 +97,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12121263657897752,
+  "drawdown_pct": 0.12129094402428686,
   "top10": [
     {
       "ticker": "META",
@@ -148,7 +148,10 @@
       "UBER"
     ]
   },
-  "benchmark": {},
+  "benchmark": {
+    "spy_1d": -0.002229,
+    "qqq_1d": -0.003187
+  },
   "nav_history": [
     {
       "date": "2026-09-03",
@@ -508,10 +511,10 @@
     },
     {
       "date": "2026-12-29",
-      "nav": 93969.89
+      "nav": 94042.63
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-29T02:32:32.783881Z",
+  "generated_at": "2026-12-29T02:52:52.511119Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
