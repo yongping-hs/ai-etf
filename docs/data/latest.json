@@ -1,9 +1,9 @@
 {
   "date": "2026-12-30",
   "account_id": "acc_001",
-  "nav": 93870.25,
+  "nav": 93851.88,
   "cash": 53676.4,
-  "invested_value": 40193.85,
+  "invested_value": 40175.48,
   "positions": [
     {
       "ticker": "COST",
@@ -41,11 +41,11 @@
     {
       "ticker": "V",
       "shares": 23,
-      "price": 443.4985,
-      "value": 10200.47,
-      "pct_of_nav": 0.1087,
+      "price": 442.7,
+      "value": 10182.1,
+      "pct_of_nav": 0.1085,
       "pe_ratio": null,
-      "return_1d": -0.0075891158898163035,
+      "return_1d": -0.009375909060395171,
       "return_1w": null,
       "return_1m": null
     }
@@ -244,8 +244,44 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12282345250050715,
-  "top10": [],
+  "drawdown_pct": 0.12299511213897153,
+  "top10": [
+    {
+      "ticker": "PLTR",
+      "rank": 1,
+      "score": 71.85714285714286
+    },
+    {
+      "ticker": "META",
+      "rank": 2,
+      "score": 71.71428571428572
+    },
+    {
+      "ticker": "V",
+      "rank": 3,
+      "score": 65.57142857142858
+    },
+    {
+      "ticker": "SHOP",
+      "rank": 4,
+      "score": 65.28571428571429
+    },
+    {
+      "ticker": "MA",
+      "rank": 5,
+      "score": 52.42857142857142
+    },
+    {
+      "ticker": "HPQ",
+      "rank": 6,
+      "score": 36.57142857142857
+    },
+    {
+      "ticker": "COST",
+      "rank": 7,
+      "score": 34.57142857142857
+    }
+  ],
   "watchlist": {
     "AI & Chips": [
       "NVDA",
@@ -632,10 +668,10 @@
     },
     {
       "date": "2026-12-30",
-      "nav": 93865.25
+      "nav": 93870.25
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-30T22:20:57.471028Z",
+  "generated_at": "2026-12-30T22:37:57.390758Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
