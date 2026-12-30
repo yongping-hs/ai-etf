@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "account_id": "acc_001",
   "nav": 94110.89,
   "cash": 73270.42,
@@ -129,29 +129,39 @@
   "drawdown_pct": 0.12057477664857028,
   "top10": [
     {
-      "ticker": "META",
-      "rank": 1,
-      "score": 71.19999999999999
-    },
-    {
       "ticker": "PLTR",
-      "rank": 2,
-      "score": 67.79999999999998
+      "rank": 1,
+      "score": 71.85714285714286
     },
     {
-      "ticker": "SHOP",
-      "rank": 3,
-      "score": 61.0
+      "ticker": "META",
+      "rank": 2,
+      "score": 71.71428571428572
     },
     {
       "ticker": "V",
+      "rank": 3,
+      "score": 65.57142857142858
+    },
+    {
+      "ticker": "SHOP",
       "rank": 4,
-      "score": 60.80000000000001
+      "score": 65.28571428571429
+    },
+    {
+      "ticker": "MA",
+      "rank": 5,
+      "score": 52.42857142857142
+    },
+    {
+      "ticker": "HPQ",
+      "rank": 6,
+      "score": 36.57142857142857
     },
     {
       "ticker": "COST",
-      "rank": 5,
-      "score": 37.199999999999996
+      "rank": 7,
+      "score": 34.57142857142857
     }
   ],
   "watchlist": {
@@ -178,8 +188,8 @@
     ]
   },
   "benchmark": {
-    "spy_1d": -0.002229,
-    "qqq_1d": -0.003187
+    "spy_1d": -0.003128,
+    "qqq_1d": -0.00582
   },
   "nav_history": [
     {
@@ -540,10 +550,10 @@
     },
     {
       "date": "2026-12-29",
-      "nav": 94115.7
+      "nav": 94110.89
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-29T23:50:03.422775Z",
+  "generated_at": "2026-12-30T00:01:05.030625Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
