@@ -1,40 +1,40 @@
 {
   "date": "2026-12-30",
   "account_id": "acc_001",
-  "nav": 93686.84,
+  "nav": 93739.68,
   "cash": 62595.58,
-  "invested_value": 31091.26,
+  "invested_value": 31144.1,
   "positions": [
     {
       "ticker": "META",
       "shares": 14,
-      "price": 701.99,
-      "value": 9827.86,
-      "pct_of_nav": 0.1049,
+      "price": 702.848,
+      "value": 9839.87,
+      "pct_of_nav": 0.105,
       "pe_ratio": null,
-      "return_1d": -0.02780893819158813,
+      "return_1d": -0.026620687744955605,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "PLTR",
       "shares": 51,
-      "price": 210.9,
-      "value": 10755.9,
-      "pct_of_nav": 0.1148,
+      "price": 211.53,
+      "value": 10788.03,
+      "pct_of_nav": 0.1151,
       "pe_ratio": null,
-      "return_1d": 0.011365271184002324,
+      "return_1d": 0.014386419220256078,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "SHOP",
       "shares": 60,
-      "price": 175.125,
-      "value": 10507.5,
+      "price": 175.27,
+      "value": 10516.2,
       "pct_of_nav": 0.1122,
       "pe_ratio": null,
-      "return_1d": -0.012155911552346577,
+      "return_1d": -0.011337996389891646,
       "return_1w": null,
       "return_1m": null
     }
@@ -177,7 +177,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12453733896162646,
+  "drawdown_pct": 0.12404357220623942,
   "top10": [
     {
       "ticker": "PLTR",
@@ -601,10 +601,10 @@
     },
     {
       "date": "2026-12-30",
-      "nav": 93708.85
+      "nav": 93686.84
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-30T20:20:24.957240Z",
+  "generated_at": "2026-12-30T20:30:59.090491Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
