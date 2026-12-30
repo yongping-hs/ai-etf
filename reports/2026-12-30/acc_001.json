@@ -1,34 +1,85 @@
 {
   "date": "2026-12-30",
   "account_id": "acc_001",
-  "nav": 94112.79,
-  "cash": 73270.42,
-  "invested_value": 20842.37,
+  "nav": 93708.85,
+  "cash": 62595.58,
+  "invested_value": 31113.27,
   "positions": [
     {
-      "ticker": "COST",
-      "shares": 10,
-      "price": 1056.5281,
-      "value": 10565.28,
-      "pct_of_nav": 0.1123,
+      "ticker": "META",
+      "shares": 14,
+      "price": 703.08,
+      "value": 9843.12,
+      "pct_of_nav": 0.105,
       "pe_ratio": null,
-      "return_1d": 0.003274300148136958,
+      "return_1d": -0.02629938925588933,
       "return_1w": null,
       "return_1m": null
     },
     {
-      "ticker": "V",
-      "shares": 23,
-      "price": 446.83,
-      "value": 10277.09,
-      "pct_of_nav": 0.1092,
+      "ticker": "PLTR",
+      "shares": 51,
+      "price": 210.15,
+      "value": 10717.65,
+      "pct_of_nav": 0.1144,
       "pe_ratio": null,
-      "return_1d": -0.0005591840386508008,
+      "return_1d": 0.007768666378938304,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "SHOP",
+      "shares": 60,
+      "price": 175.875,
+      "value": 10552.5,
+      "pct_of_nav": 0.1126,
+      "pe_ratio": null,
+      "return_1d": -0.007925315884476541,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "PLTR",
+      "side": "buy",
+      "shares": 51,
+      "price": 210.78,
+      "value": 10749.78,
+      "status": "filled"
+    },
+    {
+      "ticker": "V",
+      "side": "sell",
+      "shares": 23,
+      "price": 445.35,
+      "value": 10243.05,
+      "status": "filled"
+    },
+    {
+      "ticker": "SHOP",
+      "side": "buy",
+      "shares": 60,
+      "price": 178.4085,
+      "value": 10704.51,
+      "status": "filled"
+    },
+    {
+      "ticker": "COST",
+      "side": "sell",
+      "shares": 10,
+      "price": 1053.908,
+      "value": 10539.08,
+      "status": "filled"
+    },
+    {
+      "ticker": "META",
+      "side": "buy",
+      "shares": 14,
+      "price": 714.400714,
+      "value": 10001.61,
+      "status": "filled"
+    },
     {
       "ticker": "COST",
       "side": "buy",
@@ -126,7 +177,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12055702197719949,
+  "drawdown_pct": 0.12433166511064095,
   "top10": [
     {
       "ticker": "PLTR",
@@ -187,7 +238,10 @@
       "UBER"
     ]
   },
-  "benchmark": {},
+  "benchmark": {
+    "spy_1d": -0.003128,
+    "qqq_1d": -0.00582
+  },
   "nav_history": [
     {
       "date": "2026-09-04",
@@ -551,6 +605,6 @@
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-30T01:27:56.050282Z",
+  "generated_at": "2026-12-30T18:13:56.272469Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
