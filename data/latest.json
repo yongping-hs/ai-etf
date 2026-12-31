@@ -1,18 +1,18 @@
 {
   "date": "2026-12-31",
   "account_id": "acc_001",
-  "nav": 93839.16,
+  "nav": 93812.91,
   "cash": 53676.4,
-  "invested_value": 40162.76,
+  "invested_value": 40136.51,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1053.0,
-      "value": 9477.0,
-      "pct_of_nav": 0.101,
+      "price": 1050.4819,
+      "value": 9454.34,
+      "pct_of_nav": 0.1008,
       "pe_ratio": null,
-      "return_1d": -0.0036240454945449386,
+      "return_1d": -0.006006737128961073,
       "return_1w": null,
       "return_1m": null
     },
@@ -30,11 +30,11 @@
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 677.0,
-      "value": 10155.0,
+      "price": 676.7609,
+      "value": 10151.41,
       "pct_of_nav": 0.1082,
       "pe_ratio": null,
-      "return_1d": -0.009045932257970008,
+      "return_1d": -0.009395913229309931,
       "return_1w": null,
       "return_1m": null
     },
@@ -188,7 +188,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12311397499151741,
+  "drawdown_pct": 0.12335926979335145,
   "top10": [
     {
       "ticker": "META",
@@ -203,7 +203,7 @@
     {
       "ticker": "SHOP",
       "rank": 3,
-      "score": 67.19999999999999
+      "score": 65.6
     },
     {
       "ticker": "COST",
@@ -213,7 +213,7 @@
     {
       "ticker": "HPQ",
       "rank": 5,
-      "score": 39.60000000000001
+      "score": 41.2
     }
   ],
   "watchlist": {
@@ -244,10 +244,6 @@
     "qqq_1d": -0.007544
   },
   "nav_history": [
-    {
-      "date": "2026-09-04",
-      "nav": 104344.06
-    },
     {
       "date": "2026-09-07",
       "nav": 104359.12
@@ -603,9 +599,13 @@
     {
       "date": "2026-12-30",
       "nav": 93831.96
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 93839.16
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-31T00:14:04.236027Z",
+  "generated_at": "2026-12-31T00:33:08.643436Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
