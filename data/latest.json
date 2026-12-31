@@ -1,51 +1,51 @@
 {
   "date": "2026-12-31",
   "account_id": "acc_001",
-  "nav": 93289.5,
+  "nav": 93350.57,
   "cash": 53675.31,
-  "invested_value": 39614.64,
+  "invested_value": 39675.26,
   "positions": [
     {
       "ticker": "COST",
       "shares": 9,
-      "price": 1045.525,
-      "value": 9409.73,
-      "pct_of_nav": 0.1009,
+      "price": 1050.305,
+      "value": 9452.75,
+      "pct_of_nav": 0.1013,
       "pe_ratio": null,
-      "return_1d": -0.00788077773454906,
+      "return_1d": -0.0033449417837790383,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "HPQ",
       "shares": 323,
-      "price": 31.655,
-      "value": 10224.57,
+      "price": 31.675,
+      "value": 10231.02,
       "pct_of_nav": 0.1096,
       "pe_ratio": null,
-      "return_1d": -0.011090284286160478,
+      "return_1d": -0.010465479537644403,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 665.23,
-      "value": 9978.45,
-      "pct_of_nav": 0.107,
+      "price": 665.26,
+      "value": 9978.9,
+      "pct_of_nav": 0.1069,
       "pe_ratio": null,
-      "return_1d": -0.016688346242535273,
+      "return_1d": -0.016644001655531235,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 23,
-      "price": 434.865,
-      "value": 10001.9,
-      "pct_of_nav": 0.1072,
+      "price": 435.33,
+      "value": 10012.59,
+      "pct_of_nav": 0.1073,
       "pe_ratio": null,
-      "return_1d": -0.018607117871408917,
+      "return_1d": -0.017557717045428967,
       "return_1w": null,
       "return_1m": null
     }
@@ -188,7 +188,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12825030797346404,
+  "drawdown_pct": 0.1276796354573495,
   "top10": [
     {
       "ticker": "META",
@@ -602,10 +602,10 @@
     },
     {
       "date": "2026-12-31",
-      "nav": 93809.69
+      "nav": 93289.5
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-31T18:22:03.268704Z",
+  "generated_at": "2026-12-31T20:37:47.311906Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
