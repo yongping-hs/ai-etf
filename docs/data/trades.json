@@ -2,6 +2,24 @@
   {
     "date": "2026-12-31",
     "ticker": "SHOP",
+    "side": "buy",
+    "shares": 59,
+    "price": 172.24,
+    "value": 10162.16,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 704.22,
+    "value": 9859.08,
+    "status": "filled"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SHOP",
     "side": "sell",
     "shares": 60,
     "price": 175.327666,

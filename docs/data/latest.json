@@ -1,56 +1,94 @@
 {
   "date": "2026-12-31",
   "account_id": "acc_001",
-  "nav": 93328.3,
-  "cash": 53675.31,
-  "invested_value": 39652.99,
+  "nav": 93427.63,
+  "cash": 38909.52,
+  "invested_value": 54518.11,
   "positions": [
     {
       "ticker": "COST",
-      "shares": 9,
-      "price": 1050.505,
-      "value": 9454.55,
-      "pct_of_nav": 0.1013,
+      "shares": 4,
+      "price": 1050.91,
+      "value": 4203.64,
+      "pct_of_nav": 0.045,
       "pe_ratio": null,
-      "return_1d": -0.0031551578527844325,
+      "return_1d": -0.002770845392520469,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "HPQ",
       "shares": 323,
-      "price": 31.79,
-      "value": 10268.17,
+      "price": 31.83,
+      "value": 10281.09,
       "pct_of_nav": 0.11,
       "pe_ratio": null,
-      "return_1d": -0.006872852233676941,
+      "return_1d": -0.00562324273664479,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 663.065,
-      "value": 9945.98,
+      "price": 664.112,
+      "value": 9961.68,
       "pct_of_nav": 0.1066,
       "pe_ratio": null,
-      "return_1d": -0.01988854727132964,
+      "return_1d": -0.01834092118488739,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "META",
+      "shares": 14,
+      "price": 703.0,
+      "value": 9842.0,
+      "pct_of_nav": 0.1053,
+      "pe_ratio": null,
+      "return_1d": -0.0031055460230576927,
+      "return_1w": null,
+      "return_1m": null
+    },
+    {
+      "ticker": "SHOP",
+      "shares": 59,
+      "price": 173.3,
+      "value": 10224.7,
+      "pct_of_nav": 0.1094,
+      "pe_ratio": null,
+      "return_1d": -0.015676473929342218,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 23,
-      "price": 434.1,
-      "value": 9984.3,
-      "pct_of_nav": 0.107,
+      "price": 435.0,
+      "value": 10005.0,
+      "pct_of_nav": 0.1071,
       "pe_ratio": null,
-      "return_1d": -0.020333551488343732,
+      "return_1d": -0.018302453115479258,
       "return_1w": null,
       "return_1m": null
     }
   ],
   "trades": [
+    {
+      "ticker": "SHOP",
+      "side": "buy",
+      "shares": 59,
+      "price": 172.24,
+      "value": 10162.16,
+      "status": "filled"
+    },
+    {
+      "ticker": "META",
+      "side": "buy",
+      "shares": 14,
+      "price": 704.22,
+      "value": 9859.08,
+      "status": "filled"
+    },
     {
       "ticker": "SHOP",
       "side": "sell",
@@ -188,7 +226,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.1278877388949436,
+  "drawdown_pct": 0.12695954336480358,
   "top10": [
     {
       "ticker": "META",
@@ -602,10 +640,10 @@
     },
     {
       "date": "2026-12-31",
-      "nav": 93353.54
+      "nav": 93328.3
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-31T21:00:08.769301Z",
+  "generated_at": "2026-12-31T21:08:48.008958Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
