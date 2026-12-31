@@ -1,9 +1,9 @@
 {
   "date": "2026-12-31",
   "account_id": "acc_001",
-  "nav": 93280.04,
+  "nav": 93291.85,
   "cash": 38909.52,
-  "invested_value": 54370.52,
+  "invested_value": 54382.33,
   "positions": [
     {
       "ticker": "COST",
@@ -19,55 +19,55 @@
     {
       "ticker": "HPQ",
       "shares": 323,
-      "price": 31.74,
-      "value": 10252.02,
-      "pct_of_nav": 0.1099,
+      "price": 31.83,
+      "value": 10281.09,
+      "pct_of_nav": 0.1102,
       "pe_ratio": null,
-      "return_1d": -0.008434864104967185,
+      "return_1d": -0.00562324273664479,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "MA",
       "shares": 15,
-      "price": 663.61,
-      "value": 9954.15,
+      "price": 663.6,
+      "value": 9954.0,
       "pct_of_nav": 0.1067,
       "pe_ratio": null,
-      "return_1d": -0.019082953940755584,
+      "return_1d": -0.019097735469756932,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "META",
       "shares": 14,
-      "price": 702.0158,
-      "value": 9828.22,
-      "pct_of_nav": 0.1054,
+      "price": 700.5,
+      "value": 9807.0,
+      "pct_of_nav": 0.1051,
       "pe_ratio": null,
-      "return_1d": -0.004501198258625393,
+      "return_1d": -0.00665068988499561,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "SHOP",
       "shares": 59,
-      "price": 172.1,
-      "value": 10153.9,
-      "pct_of_nav": 0.1089,
+      "price": 172.08,
+      "value": 10152.72,
+      "pct_of_nav": 0.1088,
       "pe_ratio": null,
-      "return_1d": -0.02249233215949113,
+      "return_1d": -0.022605929796660172,
       "return_1w": null,
       "return_1m": null
     },
     {
       "ticker": "V",
       "shares": 23,
-      "price": 434.01,
-      "value": 9982.23,
-      "pct_of_nav": 0.107,
+      "price": 434.24,
+      "value": 9987.52,
+      "pct_of_nav": 0.1071,
       "pe_ratio": null,
-      "return_1d": -0.020536661325630257,
+      "return_1d": -0.020017602852564837,
       "return_1w": null,
       "return_1m": null
     }
@@ -226,7 +226,7 @@
       "status": "filled"
     }
   ],
-  "drawdown_pct": 0.12833870754776314,
+  "drawdown_pct": 0.1282283482483474,
   "top10": [
     {
       "ticker": "META",
@@ -640,10 +640,10 @@
     },
     {
       "date": "2026-12-31",
-      "nav": 93236.14
+      "nav": 93280.04
     }
   ],
   "risk_disclaimer": "⚠️ 風險提示：本通知所有內容僅供資訊整理與研究參考，不構成投資建議。股票投資有風險，過去績效不代表未來獲利。",
-  "generated_at": "2026-12-31T22:57:34.546518Z",
+  "generated_at": "2026-12-31T23:48:25.240636Z",
   "dashboard_url": "https://yp907teacher-maker.github.io/ai-etf/"
 }
