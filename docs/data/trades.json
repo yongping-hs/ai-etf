@@ -1,5 +1,131 @@
 [
   {
+    "date": "2027-01-01",
+    "ticker": "SHOP",
+    "side": "buy",
+    "shares": 59,
+    "price": 172.24,
+    "value": 10162.16,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 704.22,
+    "value": 9859.08,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "SHOP",
+    "side": "sell",
+    "shares": 60,
+    "price": 175.327666,
+    "value": 10519.66,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "PLTR",
+    "side": "sell",
+    "shares": 51,
+    "price": 212.65,
+    "value": 10845.15,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "META",
+    "side": "sell",
+    "shares": 14,
+    "price": 704.837143,
+    "value": 9867.72,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "COST",
+    "side": "buy",
+    "shares": 9,
+    "price": 1053.63,
+    "value": 9482.67,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "HPQ",
+    "side": "buy",
+    "shares": 323,
+    "price": 31.95,
+    "value": 10319.85,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "MA",
+    "side": "buy",
+    "shares": 15,
+    "price": 676.95,
+    "value": 10154.25,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "V",
+    "side": "buy",
+    "shares": 23,
+    "price": 443.258261,
+    "value": 10194.94,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "PLTR",
+    "side": "buy",
+    "shares": 51,
+    "price": 210.78,
+    "value": 10749.78,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "V",
+    "side": "sell",
+    "shares": 23,
+    "price": 445.35,
+    "value": 10243.05,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "SHOP",
+    "side": "buy",
+    "shares": 60,
+    "price": 178.4085,
+    "value": 10704.51,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "COST",
+    "side": "sell",
+    "shares": 10,
+    "price": 1053.908,
+    "value": 10539.08,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-01",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 714.400714,
+    "value": 10001.61,
+    "status": "filled"
+  },
+  {
     "date": "2026-12-31",
     "ticker": "SHOP",
     "side": "buy",
