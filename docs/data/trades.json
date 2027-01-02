@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-02",
+    "ticker": "SHOP",
+    "side": "buy",
+    "shares": 59,
+    "price": 172.24,
+    "value": 10162.16,
+    "status": "filled"
+  },
+  {
+    "date": "2027-01-02",
+    "ticker": "META",
+    "side": "buy",
+    "shares": 14,
+    "price": 704.22,
+    "value": 9859.08,
+    "status": "filled"
+  },
+  {
     "date": "2027-01-01",
     "ticker": "SHOP",
     "side": "buy",
